@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(yes)",
+      "Bash(npm create:*)",
+      "Bash(npx create-vite@latest tmp-project --template react)",
+      "Bash(mv /Users/kurt/liin-esg-platform/tmp-project/* /Users/kurt/liin-esg-platform/liin-esg-platform/)",
+      "Bash(mv /Users/kurt/liin-esg-platform/tmp-project/.* /Users/kurt/liin-esg-platform/liin-esg-platform/)",
+      "Bash(rmdir /Users/kurt/liin-esg-platform/tmp-project)",
+      "Bash(npm install:*)",
+      "Bash(python3:*)",
+      "Bash(npx vercel:*)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(.gitignore:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
